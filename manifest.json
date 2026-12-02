@@ -1,0 +1,11 @@
+{
+	"id": "vault-meeting-minutes-ai",
+	"name": "Vault Meeting Minutes AI",
+	"version": "1.0.0",
+	"minAppVersion": "1.13.4",
+	"description": "Local-first meeting notes and action-item tracker that structures raw notes into decisions, owner action tables, Bases follow-up queues, and batch weekly digest exports.",
+	"author": "Michael Lip",
+	"authorUrl": "https://github.com/theluckystrike",
+	"fundingUrl": "https://github.com/sponsors/theluckystrike/sponsorships?tier_id=690565",
+	"isDesktopOnly": false
+}
